@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Page not found · Run Janna</title>
+<script>
+  // pages of the private area exist only after signing in there
+  (function () {
+    var at = location.pathname.indexOf('/dave/view/');
+    if (at >= 0) location.replace(location.pathname.slice(0, at) + '/dave/?next=' + encodeURIComponent(location.pathname.slice(at + 11) + location.search + location.hash));
+  })();
+</script>
+<style>body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 8px; text-align: center; font: 17px/1.5 "Helvetica Neue", Helvetica, Arial, sans-serif; color: #1d1d1f; } h1, p { margin: 0; } a { color: #0066cc; }</style>
+</head>
+<body>
+<h1>Page not found</h1>
+<p><a href="/run-janna/">Go to the home page</a></p>
+</body>
+</html>
